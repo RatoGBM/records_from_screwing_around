@@ -48,6 +48,9 @@ title: Web Games
   - [Serentirove](https://alfredncy.itch.io/serenitrove)
   - [Nippets](https://vatnisse-interactive.itch.io/nippets)
 
+- Incremental
+  - [Universal Paperclips](https://www.decisionproblem.com/paperclips/)
+
 ---
 
 ## To be tested
@@ -57,5 +60,4 @@ title: Web Games
 - [A Dark Room](https://adarkroom.doublespeakgames.com/)
 - [Torn](https://www.torn.com/)
 - [Kingdom of Loadthing](https://www.kingdomofloathing.com/)
-- [Idle Paperclips](https://www.decisionproblem.com/paperclips)
 - [Utopia](https://utopia-game.com/shared/)
